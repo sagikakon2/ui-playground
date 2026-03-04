@@ -17,3 +17,5 @@ export type {
   ParallaxDirection,
   ParallaxScrollProps,
 } from "./ParallaxScroll";
+export { Carousel } from "./Carousel";
+export type { CarouselProps } from "./Carousel";

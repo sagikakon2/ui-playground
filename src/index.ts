@@ -16,6 +16,7 @@ export {
   GlassButton,
   GradientBorderButton,
   RippleButton,
+  PremiumButton,
 } from './components/buttons/index'
 
 export {
@@ -25,6 +26,10 @@ export {
   BentoGrid,
   BentoItem,
   AnimatedBorderCard,
+  FeatureCard,
+  StepCard,
+  ProductCard,
+  TestimonialCard,
 } from './components/cards/index'
 
 export {
@@ -40,6 +45,7 @@ export {
   FloatingDock,
   AnimatedNavbar,
   AnimatedTabs,
+  FloatingActionButton,
 } from './components/navigation/index'
 
 export {
@@ -48,8 +54,17 @@ export {
   StaggerContainer,
   MorphingShape,
   ParallaxScroll,
+  Carousel,
 } from './components/animations/index'
 
 export { Section } from './components/layout/index'
+
+export {
+  SectionHeader,
+  SectionDivider,
+  GlassOrb,
+} from './components/templates/index'
+
+export { ContactForm } from './components/forms/index'
 
 export { cn } from './lib/utils'

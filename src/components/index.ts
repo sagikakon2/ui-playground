@@ -56,3 +56,6 @@ export {
 
 // Layout
 export { Section } from './layout'
+
+// Templates
+export { SectionHeader, SectionDivider, GlassOrb } from './templates'

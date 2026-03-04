@@ -11,6 +11,7 @@ import {
   GradientBorderButton,
   RippleButton,
 } from '@/components/buttons'
+import { PremiumButton } from '@/components/buttons'
 import {
   TiltCard,
   GlassCard,
@@ -18,6 +19,9 @@ import {
   BentoGrid,
   BentoItem,
   AnimatedBorderCard,
+  FeatureCard,
+  StepCard,
+  TestimonialCard,
 } from '@/components/cards'
 import {
   GradientText,
@@ -32,6 +36,8 @@ import {
   Marquee,
 } from '@/components/animations'
 import { Section } from '@/components/layout'
+import { SectionHeader, SectionDivider, GlassOrb } from '@/components/templates'
+import { ContactForm } from '@/components/forms'
 
 function HeroSection() {
   return (
@@ -85,13 +91,13 @@ function HeroSection() {
           <div className="mt-8 flex items-center gap-12 text-center">
             <div>
               <div className="text-3xl font-bold text-white">
-                <CounterText value={30} suffix="+" />
+                <CounterText value={42} suffix="+" />
               </div>
               <p className="text-sm text-white/50">Components</p>
             </div>
             <div>
               <div className="text-3xl font-bold text-white">
-                <CounterText value={6} />
+                <CounterText value={9} />
               </div>
               <p className="text-sm text-white/50">Categories</p>
             </div>
@@ -493,6 +499,170 @@ function MarqueeSection() {
   )
 }
 
+function TemplateCardsSection() {
+  return (
+    <Section id="template-cards">
+      <SectionHeader
+        label="Templates"
+        heading="Ready-Made Card Templates"
+        subtitle="Production-ready card patterns extracted from real projects. Feature cards, step cards, testimonials, and more."
+      />
+
+      <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ScrollReveal direction="up" delay={0}>
+          <FeatureCard
+            icon={<span className="text-2xl">&#x26A1;</span>}
+            tag="Performance"
+            title="Lightning Fast"
+            description="Built with tree-shaking, code splitting, and optimized animations for 60fps on all devices."
+          />
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.1}>
+          <FeatureCard
+            icon={<span className="text-2xl">&#x1F3A8;</span>}
+            tag="Design"
+            title="Premium Aesthetics"
+            description="Glassmorphism, mesh gradients, and spring physics animations for a polished, premium feel."
+          />
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.2}>
+          <FeatureCard
+            icon={<span className="text-2xl">&#x1F527;</span>}
+            tag="Developer DX"
+            title="TypeScript First"
+            description="Full type safety with IntelliSense, auto-complete, and comprehensive prop documentation."
+          />
+        </ScrollReveal>
+      </div>
+
+      <SectionDivider className="my-20" />
+
+      <SectionHeader
+        label="Process"
+        heading="How It Works"
+        subtitle="Simple steps to build stunning interfaces."
+      />
+
+      <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          { step: 1, title: 'Install', description: 'Add the package to your project with npm or yarn.' },
+          { step: 2, title: 'Import', description: 'Import components and the styles.css file.' },
+          { step: 3, title: 'Compose', description: 'Combine components to build your page sections.' },
+          { step: 4, title: 'Ship', description: 'Deploy with confidence, production-ready out of the box.' },
+        ].map((item, i) => (
+          <ScrollReveal key={item.step} direction="up" delay={i * 0.1}>
+            <StepCard step={item.step} title={item.title} description={item.description} />
+          </ScrollReveal>
+        ))}
+      </div>
+    </Section>
+  )
+}
+
+function TestimonialsSection() {
+  return (
+    <Section id="testimonials">
+      <SectionHeader
+        label="Testimonials"
+        heading="What People Say"
+        subtitle="Real feedback from developers using the library."
+      />
+
+      <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ScrollReveal direction="up" delay={0}>
+          <TestimonialCard
+            quote="The glass effects and animations are incredible. Saved us weeks of custom CSS work."
+            author="Sarah Chen"
+            rating={5}
+          />
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.1}>
+          <TestimonialCard
+            quote="Best component library for modern landing pages. The TypeScript support is flawless."
+            author="Alex Rivera"
+            rating={5}
+          />
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.2}>
+          <TestimonialCard
+            quote="We ship client sites 3x faster now. The premium design quality speaks for itself."
+            author="David Park"
+            rating={5}
+          />
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.3}>
+          <TestimonialCard
+            quote="Finally a library that nails both animation performance and visual quality."
+            author="Maya Johnson"
+            rating={4}
+          />
+        </ScrollReveal>
+      </div>
+    </Section>
+  )
+}
+
+function PremiumButtonsSection() {
+  return (
+    <Section id="premium-buttons">
+      <SectionHeader
+        label="Premium CTAs"
+        heading="Premium Buttons"
+        subtitle="High-end button styles for hero sections, CTAs, and landing pages."
+      />
+
+      <div className="mt-16 flex flex-wrap items-center justify-center gap-8">
+        <ScrollReveal direction="up" delay={0}>
+          <div className="flex flex-col items-center gap-3">
+            <PremiumButton variant="dark" size="lg">Get Started Now</PremiumButton>
+            <span className="text-xs text-white/40">Dark / Large</span>
+          </div>
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.1}>
+          <div className="flex flex-col items-center gap-3">
+            <PremiumButton variant="light">Learn More</PremiumButton>
+            <span className="text-xs text-white/40">Light / Medium</span>
+          </div>
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.2}>
+          <div className="flex flex-col items-center gap-3">
+            <PremiumButton variant="glass">Contact Us</PremiumButton>
+            <span className="text-xs text-white/40">Glass / Medium</span>
+          </div>
+        </ScrollReveal>
+        <ScrollReveal direction="up" delay={0.3}>
+          <div className="flex flex-col items-center gap-3">
+            <PremiumButton variant="dark" size="sm">Small CTA</PremiumButton>
+            <span className="text-xs text-white/40">Dark / Small</span>
+          </div>
+        </ScrollReveal>
+      </div>
+    </Section>
+  )
+}
+
+function ContactSection() {
+  return (
+    <Section id="contact">
+      <SectionHeader
+        label="Contact"
+        heading="Get in Touch"
+        subtitle="A ready-to-use contact form component with light and dark variants."
+      />
+
+      <div className="mt-16 relative max-w-lg mx-auto">
+        <GlassOrb className="-top-20 -right-20" size="200px" color="rgba(99, 102, 241, 0.08)" />
+        <GlassOrb className="-bottom-20 -left-20" size="250px" color="rgba(139, 92, 246, 0.06)" />
+        <ContactForm
+          variant="dark"
+          submitLabel="Send Message"
+          onSubmit={(data) => console.log('Form submitted:', data)}
+        />
+      </div>
+    </Section>
+  )
+}
+
 function FooterSection() {
   return (
     <footer className="border-t border-white/5 py-12 text-center">
@@ -520,11 +690,15 @@ export default function App() {
 
       <div className="relative">
         <ButtonsSection />
+        <PremiumButtonsSection />
         <CardsSection />
+        <TemplateCardsSection />
         <BentoSection />
+        <TestimonialsSection />
         <TextEffectsSection />
         <BackgroundsSection />
         <TabsSection />
+        <ContactSection />
         <MarqueeSection />
         <FooterSection />
       </div>
