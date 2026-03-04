@@ -1,0 +1,78 @@
+{
+  "name": "@sagikakon2/ui-playground",
+  "version": "0.1.0",
+  "description": "Cutting-edge UI component library with animations, glassmorphism, and modern effects. Built with React, TypeScript, Tailwind CSS, and Motion.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/index.css"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:lib": "tsup",
+    "preview": "vite preview",
+    "prepublishOnly": "tsup"
+  },
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "tailwindcss",
+    "animation",
+    "glassmorphism",
+    "motion",
+    "framer-motion",
+    "design-system",
+    "typescript"
+  ],
+  "author": "Sagi Kakon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sagikakon2/ui-playground.git"
+  },
+  "homepage": "https://github.com/sagikakon2/ui-playground",
+  "bugs": {
+    "url": "https://github.com/sagikakon2/ui-playground/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "tailwindcss": ">=4"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "motion": "^13.0.0-alpha.0",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.2.0",
+    "tsup": "^8.5.1",
+    "typescript": "~5.7.0",
+    "vite": "^6.0.0"
+  }
+}
